@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MERIDIAN RSA TEST · 隐私政策 / Privacy policy</title><style>
+:root{color-scheme:light dark}body{max-width:47rem;margin:0 auto;padding:1.7rem max(1rem,4vw) 4rem;font:1rem/1.7 system-ui,sans-serif}
+h1,h2,h3{line-height:1.25}nav{padding:1em 0;border-block:1px solid #888}section{margin:3rem 0}h3{margin-top:1.8em}a{color:inherit}
+</style></head><body><header><h1>MERIDIAN RSA TEST</h1><nav><a href="#zh" lang="zh-CN">中文草稿</a> · <a href="#en" lang="en">English draft</a></nav></header><main><section lang="zh" id="zh">
+<h2>MERIDIAN RSA TEST 隐私政策草稿</h2>
+<p>适用范围为 Forerunner 965 测试表盘 1.0.1 及配套的人工测试发码流程。开发者为 Meridian Studio〔发布前与 Garmin 后台显示名称核对〕。生效日期〔发布时待填〕。隐私联系邮箱〔待填专用邮箱〕。</p>
+<h3>位置由你决定</h3>
+<p>“允许位置供天气、地球、日出日落使用”默认关闭。此时表盘显示无定位标记的地球，天气、气温和日出日落显示缺省符号。开启并同步后，自动模式可读取手表已有的最近位置和系统天气，包括观测站位置，用于天气显示、地球标记、日出日落及日照调光。数据在手表上处理，表盘不主动启动 GPS。</p>
+<p>手动模式使用你在表上选择的预设城市及其坐标。手表保存这一选择以便下次使用；手动模式只用所选城市计算地球及太阳信息，天气栏显示缺省符号。选择自动模式会删除已存的手动城市。</p>
+<p>你可以在手机 Connect IQ 的表盘设置中关闭位置开关并同步。变更到达手表后，表盘停止读取位置，清除手动城市、经纬度和天气、太阳、地球绘制缓存。升级到本版首次运行时，表盘也会删除旧版已存的位置选择。此操作只影响本表盘的数据。</p>
+<h3>健康与日常显示</h3>
+<p>“允许显示健康数据”默认关闭。你同意并同步后，表盘按可用性读取系统提供的心率、步数、热量和恢复时间，用于当前显示。读数保存在运行内存中。关闭并同步会清除表盘读数。显示时间和电量使用手表时钟与电池状态；主题、收藏、显示偏好和秒表状态保存在手表应用存储中。</p>
+<h3>设备编号与授权</h3>
+<p>表盘读取限本应用使用的系统设备标识符，在表上用 SHA-256 派生 20 位测试授权编号。原始标识符只用于本次计算。你可自行将屏幕上的派生编号提供给 Meridian Studio 申请测试码。开发者收到的是你主动提供的资料。健康读数、位置及原始设备标识符不会由表盘传至开发者。</p>
+<p>你在 Connect IQ 设置输入的 342 字符签名通过 Garmin 设置同步到手表。手表离线验证签名，成功后在应用存储中保留凭证，供切换表盘或重启后使用。清空手机输入框只清除输入值，有效凭证仍可恢复。你可以从设备移除本测试应用并清理相关设置以移除本机数据。已发出的离线永久码仍可能在相同设备及应用上再次使用。</p>
+<h3>模拟订单、备份与删除</h3>
+<p>发码工具在开发者使用的浏览器本地加密保存派生编号、模拟订单号和签发时间；开发者导出的订单备份也可能包含这些记录。测试流程无需真实付款。发码库与手表相互独立，卸载表盘无法同时删除开发者持有的记录。</p>
+<p>拟采用的人工规则为测试结束后 30 天内删除测试订单、设备授权编号、签发记录和相应备份。当前工具将记录保留至人工清理，无定时到期和逐单删除按钮。〔负责人在发布前确认测试结束标记、清理责任人及覆盖所有副本的执行安排。〕</p>
+<p>要申请查阅或删除开发者持有的测试记录，请发邮件至〔待填专用邮箱〕，提供用于定位记录的模拟订单号。请勿发送密码、私钥、完整激活码或原始设备标识。你的请求由 Meridian Studio 处理；提交给本开发者的资料由本开发者负责，Garmin 不对此承担责任。</p>
+<h3>平台服务</h3>
+<p>手机设置同步及商店安装由 Garmin 提供。若本政策托管于 GitHub Pages，访问网页还会使用 GitHub 的托管服务，GitHub 可为安全目的记录访问 IP。本应用不设授权服务器。正式商业版如推出，将另行说明其处理方式。</p>
+</section><section lang="en" id="en">
+<h2>MERIDIAN RSA TEST draft privacy policy</h2>
+<p>This draft covers version 1.0.1 of the Forerunner 965 test watch face and manual issuance of test codes. Developer: Meridian Studio [verify against the Garmin developer profile before publication]. Effective date [complete on publication]. Privacy contact [dedicated email pending].</p>
+<h3>Your location choice</h3>
+<p>“Allow location for weather, globe and sun times” is off by default. The globe has no location marker, and the weather, temperature and sun times show placeholders. If you enable the setting and sync it, automatic mode can use the watch&#x27;s last available fix and system weather, including the weather station location. The watch uses these for weather, the globe marker, sunrise, sunset and daylight-based dimming. The watch face does not start GPS.</p>
+<p>In manual mode you choose a preset city. The watch remembers that city and its coordinates, uses it for the globe and solar calculations, and shows placeholders for weather. Choosing automatic mode erases the saved city.</p>
+<p>To withdraw consent, turn off the location setting in the Connect IQ app and sync. When the watch receives the change, the face stops accessing location and clears the chosen city, coordinates, weather, solar and globe caches. On its first run after an upgrade, this version also discards the previous version&#x27;s saved location choice. This affects only data held by this face.</p>
+<h3>Health and everyday display</h3>
+<p>“Allow health data” is off by default. If you enable and sync it, the face reads available heart rate, steps, calories and recovery time for display. Readings are kept in working memory. Turning the setting off and syncing clears them. The watch clock and battery status supply the time and battery display. The face saves theme choices, favorites, display preferences and stopwatch state in its local app storage.</p>
+<h3>Device reference and activation</h3>
+<p>The face uses the application-specific device identifier supplied by the system to derive a 20-character test reference on the watch using SHA-256. It uses the original identifier only for the calculation. You may give the displayed reference to Meridian Studio to request a test code. The developer receives the details you choose to provide. The watch face does not send the developer health readings, coordinates or the original identifier.</p>
+<p>Garmin settings sync delivers the 342-character signature you enter in Connect IQ to the watch. The watch verifies it offline and saves a valid credential in private app storage for use after a restart or a watch-face change. Clearing the input field clears the input value. A previously saved valid credential can still restore access. You can remove the test app and clear its settings to remove local app data. A previously issued perpetual code may still be reused for the same device and app.</p>
+<h3>Test records, backups and deletion</h3>
+<p>The developer&#x27;s issuance tool encrypts the derived reference, test order number and issuance time in local browser storage. Exported order backups can contain these records. The test does not require a real payment. Removing the watch face does not erase the developer&#x27;s records.</p>
+<p>The proposed manual retention rule is to delete test orders, device references, issuance records and corresponding backups within 30 days after testing ends. The tool retains data until manual cleanup. It has no automatic expiry or per-order delete button. [Before publication, confirm the end-of-test event, cleanup owner and procedure covering every copy.]</p>
+<p>To request access or deletion, contact [dedicated email pending] with the test order number. Please keep passwords, private keys, full codes and the original device identifier private. Meridian Studio handles these requests and is responsible for data you submit to the developer. Garmin assumes no responsibility for those submissions.</p>
+<h3>Platform services</h3>
+<p>Garmin provides store installation and settings sync. If this policy is hosted on GitHub Pages, visiting it uses GitHub hosting, which may log IP addresses for security. The watch face uses offline authorization. A future commercial version will have its own disclosures.</p>
+</section></main></body></html>
